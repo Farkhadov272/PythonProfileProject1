@@ -1,0 +1,1 @@
+This is a simple text encoder/decoder program which runs in terminal, and uses International Morse Code method to encode/decode.
